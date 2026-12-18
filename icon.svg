@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 512 512">
+
+  <rect width="512" height="512"
+        rx="110" fill="#101827"/>
+
+  <rect x="25" y="25"
+        width="462" height="462"
+        rx="90" fill="none"
+        stroke="#E9B957"
+        stroke-width="12"/>
+
+  <text x="256" y="235"
+        font-size="145"
+        font-weight="bold"
+        text-anchor="middle"
+        font-family="Arial"
+        fill="#E9B957">HK</text>
+
+  <path d="M165 300 L110 350 L165 400"
+        fill="none"
+        stroke="#FFFFFF"
+        stroke-width="22"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <path d="M347 300 L402 350 L347 400"
+        fill="none"
+        stroke="#FFFFFF"
+        stroke-width="22"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <path d="M280 295 L232 405"
+        stroke="#E9B957"
+        stroke-width="18"
+        stroke-linecap="round"/>
+
+</svg>
