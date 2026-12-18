@@ -1,0 +1,87 @@
+/* Main application design */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: #ffffff;
+}
+
+/* Top navigation */
+
+header {
+    background: #182438;
+    padding: 22px;
+    text-align: center;
+}
+
+header h1 {
+    color: #e9b957;
+    font-size: 25px;
+    margin: 0;
+}
+
+header p {
+    color: #bdc8d8;
+}
+
+/* Welcome section */
+
+.welcome {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.welcome h2 {
+    font-size: 27px;
+    color: #ffffff;
+}
+
+.welcome p {
+    color: #bdc8d8;
+    line-height: 1.7;
+}
+
+/* Course section */
+
+.courses {
+    padding: 15px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.course {
+    background: #202e43;
+    padding: 22px;
+    margin-bottom: 16px;
+    border-radius: 14px;
+    border: 1px solid #34445c;
+    transition: 0.3s;
+}
+
+.course h3 {
+    color: #e9b957;
+    font-size: 20px;
+}
+
+.course p {
+    color: #bdc8d8;
+    line-height: 1.6;
+}
+
+/* Mobile screen support */
+
+@media (max-width: 600px) {
+    .welcome h2 {
+        font-size: 23px;
+    }
+
+    .course {
+        padding: 18px;
+    }
+}
